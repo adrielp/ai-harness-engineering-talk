@@ -11,6 +11,11 @@ tasks:
     cmds:
       - npm run dev
 
+  remote:
+    desc: Start Slidev remote server and open in browser
+    cmds:
+      - npm run remote
+
   build:
     desc: Build slides as static web app
     cmds:
