@@ -91,7 +91,7 @@ layout: default
 
 ```
 
-The spec-first roadmap. The AI **stops guessing**.
+The recipe-first roadmap. The AI **stops guessing**.
 
 <!--
 The plan is the ground of truth, most important part. Whatever goes into this
@@ -166,42 +166,7 @@ There's a dedicated skill to this.
 
 But there's also the human validation, and behavior validation which we'll talk
 about in a talk later this week.
--->
 
----
-layout: default
----
-
-<h1 class="flex items-center gap-2">Security Shifts Left <mdi-shield-lock-outline class="text-5xl text-red-400" /></h1>
-
-Every AI-assisted change runs the gauntlet:
-
-- **SAST & SCA** - Snyk scans on every diff
-- **Secret scanning** - Gitleaks pre-commit hooks
-- **SBOM generation** - supply chain for new deps
-- **Automated Governance** - attestation of changes and security scan, tests,
-  etc.
-
-
-<div class="mt-4" />
-
-And observability, has to shift left too. The paved path is required.
-
-<!--
-AI agents introduce dependencies fast. Security can't be an afterthought. The
-harness should account for this, being able to run checks locally and
-automatically before landing the pull request.
-
-The local experience is really important, and these harness guard rails are
-essential. By the time you push it to the repository, it might be too late.
-Reduce impact area.
-
-https://cybernews.com/security/claude-powered-ai-bot-compromises-five-github-repositories/
-
-
-The paved path to production is even more critical than before.
-
-We'll talk about observability in a talk later this week.
 -->
 
 ---
@@ -232,10 +197,75 @@ Use the **filesystem** as persistent memory — not the context window.
 <!--
 But good rule of thumb is to compact between phases.
 
+So between each of these phases, it's usually good to just compact
+intentionally. Most agentics tools will provide a /compact command. Which
+squashes the entire context/chat into a summarized version.
+
 More context does not mean more accuracy. Vercel found that stripping agents to
 basic bash and file access often outperforms complex retrieval systems.
 
 Compacting is part of the harness - addressing issues that may arise.
+-->
+
+---
+layout: default
+---
+
+<h1 class="flex items-center gap-2">Security HAS to be in the harness.<mdi-shield-lock-outline class="text-5xl text-red-400" /></h1>
+
+Every AI-assisted change runs the gauntlet:
+
+- **SAST & SCA** - Snyk scans on every diff
+- **Secret scanning** - Gitleaks pre-commit hooks
+- **SBOM generation** - supply chain for new deps
+- **Automated Governance** - attestation of changes and security scan, tests,
+  etc.
+
+
+<div class="mt-4" />
+
+And observability, has to shift left too. The paved path is required.
+
+<!--
+A word of caution.
+
+For AI generated code security has to be at the forefront.
+
+Now, I've always disliked this phrasing, because when everything shifts, there's
+nothing right. So just think of it being a practice that underpins software
+development and implement it in your harness.
+
+AI agents introduce dependencies fast. Security can't be an afterthought. The
+harness should account for this, being able to run checks locally and
+automatically before landing the pull request.
+
+The local experience is really important, and these harness guard rails are
+essential. By the time you push it to the repository, it might be too late.
+Reduce impact area.
+
+https://cybernews.com/security/claude-powered-ai-bot-compromises-five-github-repositories/
+
+
+The paved path to production is even more critical than before.
+
+We'll talk about observability in a talk later this week.
+-->
+
+---
+layout: image
+image: /img/owasp.png
+---
+
+<!--
+Just in case you haven't seen them, these are the OWASP Top 10's for LLMs.
+
+These are huge, and the vulnerabilities and attack service is absolutely wild.
+Entire repositories are getting deleted because of prompt injection. These are
+serious.
+
+But these can be countered if you think about Security first and imbed a
+security mindset into your harness.
+
 -->
 
 ---

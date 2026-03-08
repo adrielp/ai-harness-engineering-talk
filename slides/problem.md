@@ -10,7 +10,7 @@ AI writes code fast. But fast code ≠ <span v-mark.circle="{ color: '#f97316' }
 Every is focusing on hard coding tools into models to make them better,
 meanwhile, selling you their agentic tools and frameworks to recoup their costs.
 
-All in the guise of going faster.
+All in the guise of going faster and increased productivity.
 
 Speed without structure creates chaos. We're getting faster at the wrong thing.
 -->
@@ -79,8 +79,8 @@ layout: two-cols-header
 - Small Batch Delivery - A sensible default
 - Intentional Compaction
 - Deterministic retry logic
-- No scolding, just directness
 - Filesystem as memory
+- No scolding, just directness
 
 </div>
 

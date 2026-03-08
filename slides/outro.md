@@ -34,7 +34,9 @@ layout: end
 # Ship it.
 
 <div class="flex gap-8 justify-center mt-8 text-lg">
-  <span><mdi-github class="text-3xl" /> github.com/adrielp/ai-engineering-harness</span>
+  <span><mdi-github class="text-3xl" /> github.com/wwg-internal/ai-engineering-harness</span>
+</div>
+<div class="flex gap-8 justify-center mt-8 text-lg">
   <span><mdi-rss class="text-3xl" /> adrielperkins.substack.com</span>
 </div>
 
@@ -43,4 +45,14 @@ And enable you to ship it to prod.
 
 Go build your harness. The repo has the ticket template, plan template, and
 skill files. Link in the Substack post.
+-->
+
+---
+layout: end
+---
+
+# OTel Me More: ODD in the AI Era
+
+<!--
+Wendesday at some time.
 -->

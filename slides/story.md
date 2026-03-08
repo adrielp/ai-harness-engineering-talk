@@ -32,16 +32,17 @@ in Large Language Models.
 Tried it, of course. Found it interesting that it could generate code. But
 realistically, it was and still is just a glorified word calculator.
 
+After all, the mathematics around language has been known for 50+ years.
+
 As AI models improved, leadership was throwing AI constantly in my face. I had
 to use it. No matter what. I was fundamentally wrong if I chose to write code
 any other way.
 
-It's like you not liking sports and your friend non-stop talking about sports
-and saying you have to like sports otherwise your wrong about life.
-
 The slop was real. The pain from AI generated content from those around me,
 wild and painful to review. Just because it worked, didn't mean it was good to
 ship...
+
+Show of hands, does this resonate with anyone?
 
 I found it to be valuable at some things, where my time was short, but terrible
 at other things. Things I'd rather do. But I needed to really understand the
